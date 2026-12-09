@@ -1,20 +1,20 @@
 {
-  "name": "quom",
-  "package": "quom",
-  "version": "1.0.0",
-  "title": "مكتبة quom — مكتبة quom للغة APL للغة APL",
-  "description": "مكتبة quom للغة APL. كلمات عربية للغة APL تلف حزمة quom.",
-  "entry": "quom_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "quom"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "quom"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-quom"
+ "name": "quom",
+ "package": "quom",
+ "version": "1.0.0",
+ "title": "مكتبة quom للغة APL",
+ "description": "مكتبة quom للغة APL. كلمات عربية للغة APL تلف حزمة quom.",
+ "entry": "quom_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "quom"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "quom"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-quom"
 }
